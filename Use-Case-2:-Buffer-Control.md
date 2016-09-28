@@ -2,10 +2,12 @@
 * Fraunhofer Fokus
 
 # Use Case Description 
-* For media synchronization, interactive video and ad insertion use cases an accurately reported current play position (as the presentation time of the currently presented frame) is required.
-* We’ve seen offsets of up to 800ms, testing with different Smart TVs, HbbTV etc.. For testing, the actual play position was “burned” into the video.
-* The issue might not originate from an inaccurate media engine, but maybe slow event pipeline or low JavaScript resolution timer => performance
-* Device manufactures probably have more insight into this.
+* For low-latency streaming use cases, controlling buffer behaviour is needed (e.g. setting buffer size). OIPF DAE [1] for example, specified a setBufferingStrategy(name).
+* This is more of a requirement for type1 playback, than type3 via MSE where the Web app is managing the buffer either in JS memory or MSE sourceBuffer
+* However, even for type3, the media engine, which is filled with segments via MSE, might manage an internal buffer. This buffer could lead to additional latency and cannot be controlled by the Web app.
+
+# Comments
+This use case is treated with lower priority because it is primarily about Type 1 operation
 
 # Overlap with other use cases
 
