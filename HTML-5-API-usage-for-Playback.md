@@ -67,3 +67,8 @@ media data with differing quality (differing bitrate and/or resolution) can be a
 # Teardown/Cleanup
 ## Remove Source Buffer
 `SourceBuffer.remove()`
+
+# References
+[1]	Media Source Extensions, W3C Candidate Recommendation 05 July 2016, https://www.w3.org/TR/media-source/
+[2]	The HTML 5 JavaScript API Index, http://html5index.org/
+[3]	MediaSource Interface, https://developer.mozilla.org/en-US/docs/Web/API/MediaSource
