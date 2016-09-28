@@ -8,7 +8,6 @@
 * EME robustness [3] property to query CDM security level is another example, which does not return useful values across browsers and DRMs today.
 
 # Comments
-This use case is treated with lower priority because it is primarily about Type 1 operation
 
 # Overlap with other use cases
 
