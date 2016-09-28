@@ -1,3 +1,6 @@
+# Supporters
+* Fraunhofer Fokus (Submitter)
+
 # Use Case Description 
 * For media synchronization, interactive video and ad insertion use cases an accurately reported current play position (as the presentation time of the currently presented frame) is required.
 * We’ve seen offsets of up to 800ms, testing with different Smart TVs, HbbTV etc.. For testing, the actual play position was “burned” into the video.
