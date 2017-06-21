@@ -31,7 +31,7 @@ For a track buffer that supports a media profile and for which the track buffer 
 The switch is carried out at presentation time t which is the start time of the next CMAF fragment i+1 
 
 ## Expected Observation
-The switch shall be seamless.
+The switch is expected to be seamless.
 
 For video:
 * There is no visible pixel shift during or as a result of a Representation switch. 
