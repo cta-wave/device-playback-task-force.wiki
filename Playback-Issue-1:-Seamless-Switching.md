@@ -8,17 +8,15 @@ Seamless Switching is typically used to switch Tracks in one Switching Set. The 
 * DASH-IF IOP: A key functionality is the ability that the DASH client can seamlessly switch across different Representations of the same media component. DASH clients should use the common timeline across different Representation representing the same media component to present one Representation up to a certain time t and continue presentation of another Representation from time t onwards. However, in practical implementations, this operation may be complex, as switching at time t may require parallel download and decoding of two Representations. Therefore, providing suitable switching opportunities in regular time intervals simplifies client implementations.
 * DVB-DASH:
   * The video presentation shall be considered seamless if the following conditions are met: 
-* * * Temporal alignment with other media streams (e.g. audio) is maintained. 
-* * * There is no delay between the end of the last frame presented from a first Representation (as indicated by the presentation time and presentation duration of that frame) and the presentation of the first frame from a new Representation.
-* * * There are no missing frames or black frames. 
-* * * There is no visible pixel shift during or as a result of a Representation switch. 
-* * * There are no visible changes in colour or luminance introduced by the Player. 
-* * For audio presentation to be considered seamless the following conditions shall be met: 
-* * * There are no audible clicks, glitches or discontinuities. 
-* * * Audio presentation is continuous, with no pauses, missing or extra audio. 
-* * * Temporal alignment with other media streams (e.g. video, additional 
-
-
+    * Temporal alignment with other media streams (e.g. audio) is maintained. 
+    * There is no delay between the end of the last frame presented from a first Representation (as indicated by the presentation time and presentation duration of that frame) and the presentation of the first frame from a new Representation.
+    * There are no missing frames or black frames. 
+    * There is no visible pixel shift during or as a result of a Representation switch. 
+    * There are no visible changes in colour or luminance introduced by the Player. 
+  * For audio presentation to be considered seamless the following conditions shall be met: 
+    * There are no audible clicks, glitches or discontinuities. 
+    * Audio presentation is continuous, with no pauses, missing or extra audio. 
+    * Temporal alignment with other media streams (e.g. video, additional 
 
 # Definitions
 
