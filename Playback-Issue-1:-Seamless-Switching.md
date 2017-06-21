@@ -1,9 +1,8 @@
 # Overview of Playback Issue
-* describe the issue
+Seamless Switching is typically used to switch Tracks in one Switching Set. The expectation is that the WAVE device switches such that the switch is perceived seamless by the user, as long as the content conforms to the WAVE specification and the content is authored properly.
 
 # References and Background
-* provide for example references to CMAF specification or WAVE content specification
-* also references to other specifications are welcome, such as DVB or HbbTV
+
 
 # Definitions
 
