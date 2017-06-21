@@ -36,7 +36,7 @@ The switch shall be seamless.
 For video:
 * There is no visible pixel shift during or as a result of a Representation switch. 
   * No visible shifts of objects in the video
-  * No spatial offset of pixels in the video 
+  * No visible spatial offset of pixels in the video 
 * There are no visible changes in colour or luminance introduced by the device.
 
 For audio:
