@@ -11,11 +11,11 @@ The support for a media profile, signaled by the compatibility brand, indicates 
 
 ## Action/Stimulus
 For a track buffer that supports a media profile, **Sequential Playback" of a CMAF Track k, consisting of a sequence if CMAF Header and CMAF Fragments refers to the following action:
-* The track buffer is initialized with the CMAF header of the track k
-* The first CMAF Fragment of the CMAF track is appended to the track buffer
-* The playback is initialized at wall-clock time Ti and the first sample of the first fragment with presentation time tf[k,i=1]=0 is played back at wall-clock time Tp
-* The next fragment i=2 with presentation time tf[k,i=2] is added to the track buffer prior to Ti + tf[k,i=2] - tf[k,i=1]
-* The following fragments i with presentation time tf[k,i] are added sequentially to the track buffer prior to Ti + tf[k,i] - tf[k,i-1]     
+* The track buffer is _initialized _with the CMAF header of the track k
+* The first CMAF Fragment of the CMAF track is _appended _to the track buffer
+* The playback is _initialized _at wall-clock time Ti and the first sample of the first fragment with presentation time tf[k,i=1]=0 is played back at wall-clock time Tp
+* The next fragment i=2 with presentation time tf[k,i=2] is _appended_ to the track buffer prior to Ti + tf[k,i=2] - tf[k,i=1]
+* The following fragments i with presentation time tf[k,i] are _appended_ sequentially to the track buffer prior to Ti + tf[k,i] - tf[k,i-1]     
 
 ## Expected Observation
 The playback shall be continuous and time-accurate.
