@@ -1,5 +1,5 @@
 # Overview of Playback Issue
-* describe the issue
+* similar as the track switch, but media profile may change. Also requires to switch for different media types.
 
 # References and Background
 * provide for example references to CMAF specification or WAVE content specification
